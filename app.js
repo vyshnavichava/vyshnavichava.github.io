@@ -28,6 +28,7 @@
   var state = {
     view: "home",
     category: "All",
+    certCategory: "All",
     internTab: INTERNSHIP.tabs[0].id,
     activeSkillDomain: "all",
     selectedSkill: null,
@@ -491,8 +492,8 @@
     card.innerHTML =
       '<div class="exp-header">' +
       "<div>" +
-      '<span class="exp-badge">Internship &middot; ' +
-      escapeHtml(INTERNSHIP.project) +
+      '<span class="exp-badge">' +
+      escapeHtml((INTERNSHIP.company ? INTERNSHIP.company + " · " : "") + INTERNSHIP.project) +
       "</span>" +
       '<h3 class="exp-role">' +
       escapeHtml(INTERNSHIP.role) +
@@ -505,9 +506,16 @@
       '<span class="exp-period">' +
       escapeHtml(INTERNSHIP.period) +
       "</span>" +
+      '<div style="display:flex;gap:0.5rem;flex-wrap:wrap">' +
+      (INTERNSHIP.certUrl
+        ? '<a class="btn btn-accent-soft btn-sm" href="' +
+          escapeHtml(INTERNSHIP.certUrl) +
+          '" target="_blank" rel="noopener noreferrer">Internship Certificate &nearr;</a>'
+        : "") +
       '<a class="btn btn-secondary btn-sm" href="' +
       escapeHtml(INTERNSHIP.repoUrl) +
       '" target="_blank" rel="noopener noreferrer">Edutrack Repository &nearr;</a>' +
+      "</div>" +
       "</div>" +
       "</div>" +
       '<div class="exp-body">' +
@@ -542,44 +550,105 @@
   }
 
   /* ---------------- Certifications ---------------- */
+  function getCertTone(cat) {
+    if (cat === "Cloud & Data") return "cloud";
+    if (cat === "Security & Cloud") return "sec";
+    if (cat === "Web Development") return "web";
+    return "dsa";
+  }
+
   function renderCertifications() {
     var wrap = document.getElementById("certificationsContainer");
     if (!wrap || !CERTIFICATIONS) return;
 
-    if (!CERTIFICATIONS.items || CERTIFICATIONS.items.length === 0) {
-      wrap.innerHTML =
-        '<div class="cert-card-banner">' +
-        "<div>" +
-        "<h3>LinkedIn Licenses &amp; Certifications</h3>" +
-        "<p>" +
-        escapeHtml(CERTIFICATIONS.summary) +
-        " LinkedIn requires sign-in to read individual entries automatically—view all verified credentials directly on LinkedIn.</p>" +
-        "</div>" +
-        '<a class="btn btn-primary" href="' +
-        escapeHtml(CERTIFICATIONS.linkedinUrl) +
-        '" target="_blank" rel="noopener noreferrer">Open LinkedIn Certifications &nearr;</a>' +
-        "</div>";
-      return;
-    }
+    var items = CERTIFICATIONS.items || [];
+    var counts = { All: items.length };
+    items.forEach(function (c) {
+      counts[c.category] = (counts[c.category] || 0) + 1;
+    });
 
-    wrap.innerHTML =
-      '<div class="certs-grid">' +
-      CERTIFICATIONS.items
-        .map(function (c) {
+    var filtersHtml =
+      '<div class="filter-bar" role="tablist" aria-label="Certification categories">' +
+      Object.keys(counts)
+        .map(function (cat) {
+          var active = state.certCategory === cat;
           return (
-            '<article class="cert-item">' +
-            "<h3>" +
+            '<button type="button" class="filter-pill' +
+            (active ? " active" : "") +
+            '" data-cert-cat="' +
+            escapeHtml(cat) +
+            '">' +
+            escapeHtml(cat) +
+            " (" +
+            counts[cat] +
+            ")</button>"
+          );
+        })
+        .join("") +
+      "</div>";
+
+    var filtered = items.filter(function (c) {
+      return state.certCategory === "All" || c.category === state.certCategory;
+    });
+
+    var cardsHtml =
+      '<div class="certs-grid">' +
+      filtered
+        .map(function (c) {
+          var skillsHtml = (c.skills || [])
+            .map(function (s) {
+              return "<span>" + escapeHtml(s) + "</span>";
+            })
+            .join("");
+          return (
+            '<article class="cert-item" data-cert-tone="' +
+            getCertTone(c.category) +
+            '">' +
+            "<div>" +
+            '<div class="cert-top">' +
+            '<span class="cert-issuer">' +
+            escapeHtml(c.issuer) +
+            "</span>" +
+            '<span class="cert-date">Issued ' +
+            escapeHtml(c.date) +
+            "</span>" +
+            "</div>" +
+            '<h3 class="cert-title">' +
             escapeHtml(c.title) +
             "</h3>" +
-            "<p>" +
-            escapeHtml(c.issuer) +
-            (c.date ? " &middot; " + escapeHtml(c.date) : "") +
-            "</p>" +
+            (skillsHtml || c.credentialId
+              ? '<div class="cert-meta-row">' +
+                skillsHtml +
+                (c.credentialId
+                  ? "<span>ID: " + escapeHtml(c.credentialId) + "</span>"
+                  : "") +
+                "</div>"
+              : "") +
+            "</div>" +
+            '<div class="cert-footer">' +
+            '<span class="cert-date">' +
+            escapeHtml(c.category) +
+            "</span>" +
+            (c.credentialUrl
+              ? '<a class="text-link" href="' +
+                escapeHtml(c.credentialUrl) +
+                '" target="_blank" rel="noopener noreferrer">View Credential &nearr;</a>'
+              : "") +
+            "</div>" +
             "</article>"
           );
         })
         .join("") +
       "</div>";
+
+    wrap.innerHTML = filtersHtml + cardsHtml;
+
+    wrap.querySelectorAll("[data-cert-cat]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.certCategory = btn.getAttribute("data-cert-cat");
+        renderCertifications();
+      });
+    });
   }
 
   /* ---------------- Skills Explorer (Interactive Donut + Spotlight) ---------------- */

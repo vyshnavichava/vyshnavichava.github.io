@@ -6,24 +6,27 @@ window.PORTFOLIO_DATA = {
     monogram: "VC.",
     tagline: "Turning deep learning research & cloud engineering into dependable products.",
     role: "AI Researcher · Full-Stack Engineer · Azure Data Specialist",
-    bio: "Undergraduate researcher at SRM University-AP crafting Vision Transformer models, Model Context Protocol (MCP) platforms, and governed Microsoft Azure analytics.",
+    bio: "B.Tech Computer Science student at SRM University-AP and NxtWave CCBP 4.0 Academy fellow building Vision Transformer systems, MCP platforms, and Azure analytics.",
     university: "SRM University-AP",
+    location: "Telangana, India",
     email: "vyshnavichava27@gmail.com",
     academicEmail: "vyshnavi_chava@srmap.edu.in",
     github: "https://github.com/vyshnavichava",
     linkedin: "https://www.linkedin.com/in/vyshnavichava",
     linkedinCerts: "https://www.linkedin.com/in/vyshnavichava/details/certifications/",
     leetcode: "https://leetcode.com/u/vyshnavi_chava/",
-    avatarUrl: "https://avatars.githubusercontent.com/u/204913405?v=4",
+    avatarUrl: "assets/profile.jpg",
   },
 
   INTERNSHIP: {
     id: "edutrack",
-    role: "Azure Cloud & Data Analytics Intern",
+    role: "Azure Data Engineer Intern",
+    company: "Edubot",
     project: "Edutrack",
     tagline: "Enterprise student progress analytics governed on Microsoft Azure.",
     period: "August 2025",
     repoUrl: "https://github.com/vyshnavichava/Edutrack",
+    certUrl: "https://drive.google.com/file/d/1tNzIK25lfDbaW7EBr1gJOmgChAssyICA/view?usp=drivesdk",
     summary:
       "Built an Azure-backed student analytics platform unifying relational academic data, role-based identity security, secret management, and Power BI decision dashboards.",
     tabs: [
@@ -80,9 +83,93 @@ window.PORTFOLIO_DATA = {
 
   CERTIFICATIONS: {
     summary:
-      "Professional licenses and technical certifications verified on LinkedIn.",
+      "9 verified licenses and certifications earned across Oracle, AlgoUniversity, Forage (Tata), Edubot, Infosys Springboard, NxtWave, and IBM.",
     linkedinUrl: "https://www.linkedin.com/in/vyshnavichava/details/certifications/",
-    items: [],
+    items: [
+      {
+        title: "Java SE 17 Developer",
+        issuer: "Oracle",
+        category: "Programming & DSA",
+        date: "Feb 2026",
+        skills: ["Java"],
+        credentialUrl:
+          "https://www.linkedin.com/in/vyshnavichava/overlay/Certifications/44158352/treasury/?profileId=ACoAAEY3n8YBfZxr8PW-b-hL-QvrXWKFzzKheek",
+      },
+      {
+        title: "Dynamic Programming Camp Completion Certificate",
+        issuer: "AlgoUniversity",
+        category: "Programming & DSA",
+        date: "May 2026",
+        skills: ["Dynamic Programming", "Algorithms"],
+        credentialUrl:
+          "https://d3uam8jk4sa4y4.cloudfront.net/static/certificates/Dynamic_Programming_camp/vyshnavi-chava.png",
+      },
+      {
+        title: "Tata — GenAI Powered Data Analytics Job Simulation",
+        issuer: "Forage",
+        category: "Cloud & Data",
+        date: "Aug 2025",
+        credentialId: "nPKXrgSukuBMYJGPL",
+        skills: ["GenAI", "Data Analytics"],
+        credentialUrl:
+          "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_FwSkCiJCdMQwwP6nD_1755178564889_completion_certificate.pdf",
+      },
+      {
+        title: "Tata — Cybersecurity Analyst Job Simulation",
+        issuer: "Forage",
+        category: "Security & Cloud",
+        date: "Aug 2025",
+        credentialId: "jvxxPtYJ7DpqoB8g6",
+        skills: ["Cybersecurity", "IAM"],
+        credentialUrl:
+          "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/gmf3ypEXBj2wvfQWC_ifobHAoMjQs9s6bKS_FwSkCiJCdMQwwP6nD_1755249903405_completion_certificate.pdf",
+      },
+      {
+        title: "Azure Data Engineer Internship Certificate",
+        issuer: "Edubot",
+        category: "Cloud & Data",
+        date: "Aug 2025",
+        skills: ["Azure Data Engineer", "Power BI"],
+        credentialUrl:
+          "https://drive.google.com/file/d/1tNzIK25lfDbaW7EBr1gJOmgChAssyICA/view?usp=drivesdk",
+      },
+      {
+        title: "Python for Data Science",
+        issuer: "Infosys Springboard",
+        category: "Cloud & Data",
+        date: "Jul 2025",
+        skills: ["Python", "Pandas"],
+        credentialUrl:
+          "https://drive.google.com/file/d/1jOGmJmB0HwadhyjD2IzPlCLYHs7dz_ft/view?usp=drivesdk",
+      },
+      {
+        title: "Responsive Website Development",
+        issuer: "NxtWave",
+        category: "Web Development",
+        date: "Jul 2025",
+        skills: ["Responsive Web Design"],
+        credentialUrl:
+          "https://drive.google.com/file/d/1h6aZu_A5AeQOqukmoe-P_FmlLY1f_WRY/view?usp=drivesdk",
+      },
+      {
+        title: "Static Website Development",
+        issuer: "NxtWave",
+        category: "Web Development",
+        date: "Jun 2025",
+        skills: ["HTML", "CSS"],
+        credentialUrl:
+          "https://drive.google.com/file/d/1b87b6nca4zMTOAfEFn2-5UNnYENFdj5W/view?usp=drivesdk",
+      },
+      {
+        title: "Web Development Fundamentals",
+        issuer: "IBM",
+        category: "Web Development",
+        date: "Jun 2025",
+        skills: ["Web Development"],
+        credentialUrl:
+          "https://drive.google.com/file/d/1N6ZRidVS26GK9DA5HmBiJmj8Vf5vh29O/view?usp=drivesdk",
+      },
+    ],
   },
 
   PROJECTS: [
@@ -338,6 +425,7 @@ window.PORTFOLIO_DATA = {
       summary: "Core languages, security protocols, problem solving, and academic writing.",
       skills: [
         { name: "Python", projects: ["SCALE-Former", "Edutrack", "MedicinalPlantViT"] },
+        { name: "Java (Oracle SE 17)", projects: [] },
         { name: "SQL", projects: ["Edutrack", "Online Voting System"] },
         { name: "OAuth 2.1 / PKCE / Clerk / JWT", projects: ["SOPFlow", "Open-WebUI", "EduReach Platform"] },
         { name: "LaTeX & IEEE Research Writing", projects: ["SCALE-Former"] },

@@ -294,6 +294,7 @@ html[data-theme="dark"] .icon-moon {
   height: 100%;
   border-radius: 50%;
   object-fit: cover;
+  object-position: 50% 18%;
   display: block;
   background: var(--surface);
   border: 3px solid var(--surface);
@@ -897,12 +898,104 @@ html[data-theme="dark"] .btn-primary {
 }
 
 .cert-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-left: 4px solid var(--linkedin);
+  border-left: 4px solid var(--accent);
   border-radius: var(--radius-md);
-  padding: 1.4rem;
+  padding: 1.35rem 1.45rem;
   box-shadow: var(--shadow-sm);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.cert-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.cert-item[data-cert-tone="cloud"] {
+  border-left-color: var(--brass);
+}
+.cert-item[data-cert-tone="dsa"] {
+  border-left-color: var(--accent);
+}
+.cert-item[data-cert-tone="sec"] {
+  border-left-color: var(--sage);
+}
+.cert-item[data-cert-tone="web"] {
+  border-left-color: var(--plum);
+}
+
+.cert-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.cert-issuer {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.18rem 0.55rem;
+  border-radius: 4px;
+}
+
+.cert-item[data-cert-tone="cloud"] .cert-issuer {
+  color: var(--brass);
+  background: var(--brass-soft);
+}
+.cert-item[data-cert-tone="sec"] .cert-issuer {
+  color: var(--sage);
+  background: var(--sage-soft);
+}
+.cert-item[data-cert-tone="web"] .cert-issuer {
+  color: var(--plum);
+  background: var(--plum-soft);
+}
+
+.cert-date {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-soft);
+}
+
+.cert-title {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 500;
+  margin: 0 0 0.6rem;
+  line-height: 1.3;
+}
+
+.cert-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.85rem;
+}
+
+.cert-meta-row span {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.16rem 0.48rem;
+  border-radius: 4px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--ink-muted);
+}
+
+.cert-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
 }
 
 /* SKILLS - Interactive Visual Explorer */
