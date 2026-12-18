@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vyshnavi Chava — AI Researcher, Full-Stack &amp; Cloud Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Vyshnavi Chava: AI & Vision Transformer research (SCALE-Former), Full-Stack & MCP systems (SOPFlow, EduReach), and Azure Cloud Analytics internship (Edutrack)."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("vc-theme");
+          if (saved === "dark" || saved === "light") {
+            document.documentElement.setAttribute("data-theme", saved);
+          } else if (
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches
+          ) {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Vyshnavi Chava home">
+          <span class="brand-monogram">VC.</span>
+          <span class="brand-name">Vyshnavi Chava</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="#about" data-nav="about">About</a>
+          <a href="#internship" data-nav="internship">Internship</a>
+          <a href="#projects" data-nav="projects">Projects</a>
+          <a href="#skills" data-nav="skills">Skills</a>
+          <a href="#contact" data-nav="contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn search-trigger"
+            id="openPaletteBtn"
+            aria-label="Quick search (Ctrl+K or /)"
+            title="Quick search (Ctrl+K or /)"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span class="search-label">Search</span>
+            <kbd class="kbd-hint">/</kbd>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle color theme"
+            title="Toggle light/dark theme"
+          >
+            <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" id="mobileNav" hidden>
+        <div class="container mobile-nav-inner">
+          <a href="#about">About</a>
+          <a href="#internship">Internship</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero / About Section -->
+      <section class="hero-section" id="about">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>SRM University-AP &middot; AI, Full-Stack &amp; Cloud Data</span>
+            </div>
+            <h1 class="hero-title">Vyshnavi Chava</h1>
+            <p class="hero-subtitle">
+              AI Researcher, Full-Stack Engineer &amp; Azure Data Specialist building
+              dependable models, protocol-driven web platforms, and cloud analytics.
+            </p>
+            <p class="hero-body">
+              My work spans medical computer vision with Vision Transformers
+              (<strong>SCALE-Former</strong>), Model Context Protocol &amp; RAG SaaS
+              applications (<strong>SOPFlow</strong>, <strong>EduReach</strong>), and
+              enterprise Azure student analytics engineered during my
+              <strong>Edutrack</strong> internship.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#projects">
+                Explore Projects
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="#internship">Edutrack Internship</a>
+              <a
+                class="btn btn-ghost"
+                href="https://github.com/vyshnavichava"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-ledger reveal" aria-label="Profile highlights">
+            <div class="ledger-header">
+              <img
+                class="ledger-avatar"
+                src="https://avatars.githubusercontent.com/u/204913405?v=4"
+                alt="Vyshnavi Chava avatar"
+                width="56"
+                height="56"
+              />
+              <div>
+                <div class="ledger-name">Vyshnavi Chava</div>
+                <div class="ledger-handle">@vyshnavichava &middot; SRM University-AP</div>
+              </div>
+            </div>
+
+            <div class="ledger-stats" id="heroStats"></div>
+
+            <div class="ledger-footer">
+              <span>Focus Areas</span>
+              <div class="ledger-tags">
+                <span>Vision Transformers</span>
+                <span>MCP &amp; OAuth 2.1</span>
+                <span>Azure Analytics</span>
+                <span>TypeScript &amp; Python</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Internship Section -->
+      <section class="section" id="internship">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <span class="section-kicker">01 &mdash; Experience</span>
+              <h2 class="section-title">Internship Experience</h2>
+            </div>
+            <p class="section-desc">
+              Cloud data engineering, role-based security governance, and interactive
+              BI analytics built on Microsoft Azure.
+            </p>
+          </div>
+
+          <article class="internship-card reveal" id="internshipCard">
+            <!-- Populated by app.js -->
+          </article>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="section section-tinted" id="projects">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <span class="section-kicker">02 &mdash; Selected Works</span>
+              <h2 class="section-title">Engineering &amp; Research Projects</h2>
+            </div>
+            <p class="section-desc">
+              Sourced directly from my GitHub repositories—spanning deep learning
+              research, full-stack TypeScript systems, ML apps, and web fundamentals.
+            </p>
+          </div>
+
+          <div class="projects-toolbar reveal">
+            <div class="filter-pills" id="projectFilters" role="tablist" aria-label="Filter projects by category">
+              <!-- Populated by app.js -->
+            </div>
+
+            <div class="toolbar-right">
+              <div class="input-wrap">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input
+                  type="search"
+                  id="projectSearch"
+                  placeholder="Filter by name or tech..."
+                  aria-label="Filter projects by name or technology"
+                />
+              </div>
+
+              <button type="button" class="sort-btn" id="sortToggle" title="Toggle project ordering">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 6h18M7 12h10M10 18h4"></path>
+                </svg>
+                <span id="sortLabel">Featured First</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="projects-meta" id="projectsMeta"></div>
+
+          <div class="projects-grid" id="projectsGrid">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <span class="section-kicker">03 &mdash; Capabilities</span>
+              <h2 class="section-title">Technical Skills &amp; Stack</h2>
+            </div>
+            <p class="section-desc">
+              Select a domain to inspect technologies and trace how each skill is
+              applied across shipped repositories.
+            </p>
+          </div>
+
+          <div class="skills-tabs reveal" id="skillsTabs" role="tablist" aria-label="Skill categories">
+            <!-- Populated by app.js -->
+          </div>
+
+          <div class="skills-grid reveal" id="skillsGrid">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section section-tinted" id="contact">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <span class="section-kicker">04 &mdash; Correspondence</span>
+              <h2 class="section-title">Get in Touch</h2>
+            </div>
+            <p class="section-desc">
+              Open to software engineering, AI/ML research, and cloud data roles or
+              collaborations.
+            </p>
+          </div>
+
+          <div class="contact-grid reveal">
+            <div class="contact-card">
+              <h3>Direct Channels</h3>
+              <p class="contact-lead">
+                Reach out via university email or inspect my open-source repositories
+                directly on GitHub.
+              </p>
+
+              <div class="contact-rows">
+                <div class="contact-row">
+                  <div>
+                    <span class="contact-label">Email</span>
+                    <a class="contact-value" href="mailto:vyshnavi_chava@srmap.edu.in">
+                      vyshnavi_chava@srmap.edu.in
+                    </a>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn btn-secondary btn-sm"
+                    id="copyEmailBtn"
+                    aria-label="Copy email address"
+                  >
+                    Copy
+                  </button>
+                </div>
+
+                <div class="contact-row">
+                  <div>
+                    <span class="contact-label">GitHub</span>
+                    <a
+                      class="contact-value"
+                      href="https://github.com/vyshnavichava"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      github.com/vyshnavichava
+                    </a>
+                  </div>
+                  <a
+                    class="btn btn-secondary btn-sm"
+                    href="https://github.com/vyshnavichava"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Visit &nearr;
+                  </a>
+                </div>
+
+                <div class="contact-row">
+                  <div>
+                    <span class="contact-label">Affiliation</span>
+                    <span class="contact-value">SRM University-AP</span>
+                  </div>
+                  <span class="badge-subtle">India</span>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-card contact-form" id="contactForm">
+              <h3>Compose a Note</h3>
+              <p class="contact-lead">
+                Draft a quick message below to open your mail client with pre-filled details.
+              </p>
+
+              <div class="form-row">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="e.g. Dr. Rao / Hiring Lead" required />
+              </div>
+
+              <div class="form-row">
+                <label for="messageSubject">Subject</label>
+                <input type="text" id="messageSubject" name="subject" placeholder="Internship / Collaboration / Research" required />
+              </div>
+
+              <div class="form-row">
+                <label for="messageBody">Message</label>
+                <textarea id="messageBody" name="body" rows="4" placeholder="Write a brief note..." required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Open in Mail Client</button>
+                <span class="form-status" id="formStatus" role="status" aria-live="polite"></span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="yearNow">2026</span> Vyshnavi Chava. Built with clean HTML, CSS &amp; JavaScript.</p>
+        <div class="footer-links">
+          <a href="#about">Top</a>
+          <a href="#internship">Edutrack</a>
+          <a href="#projects">Projects</a>
+          <a href="https://github.com/vyshnavichava" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Case Study Modal -->
+    <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-dialog" role="document">
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close project details">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <!-- Command / Quick Jump Palette -->
+    <div class="modal-backdrop" id="paletteModal" hidden role="dialog" aria-modal="true" aria-label="Quick search palette">
+      <div class="palette-dialog" role="document">
+        <div class="palette-input-row">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="text"
+            id="paletteInput"
+            placeholder="Jump to a project, skill, or section..."
+            autocomplete="off"
+          />
+          <kbd class="kbd-hint">Esc</kbd>
+        </div>
+        <div class="palette-results" id="paletteResults"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </body>
+</html>
