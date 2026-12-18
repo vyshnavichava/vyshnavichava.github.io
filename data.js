@@ -287,24 +287,6 @@ window.PORTFOLIO_DATA = {
       repoUrl: "https://github.com/vyshnavichava/disney-Movies-website",
       liveUrl: null,
     },
-    {
-      id: "counter-app",
-      title: "Interactive Counter Utility",
-      subtitle: "DOM State & Bootstrap Micro-App",
-      tagline: "Lightweight JavaScript state-control app with responsive Bootstrap styling.",
-      category: "Web Development",
-      year: "2025",
-      shortDesc:
-        "Minimalist browser counter demonstrating clean DOM event handling, reset controls, and color-coded state feedback.",
-      fullDesc:
-        "Clean HTML, CSS, Bootstrap, and JavaScript micro-project focused on responsive layout and instant DOM updates.",
-      highlights: [
-        "Event-driven increment, decrement, and reset controls with visual feedback.",
-      ],
-      tech: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-      repoUrl: "https://github.com/vyshnavichava/counter",
-      liveUrl: null,
-    },
   ],
 
   SKILL_CATEGORIES: [
@@ -332,7 +314,7 @@ window.PORTFOLIO_DATA = {
         { name: "Node.js & Express", projects: ["SOPFlow", "EduReach Platform"] },
         { name: "Tailwind CSS", projects: ["SOPFlow", "EduReach Platform", "Open-WebUI"] },
         { name: "Flask & Streamlit", projects: ["Fertilizer Recommendation System", "MedicinalPlantViT"] },
-        { name: "HTML5 / CSS3 / JS", projects: ["Disney Movies Showcase", "Interactive Counter Utility"] },
+        { name: "HTML5 / CSS3 / JS", projects: ["Disney Movies Showcase"] },
         { name: "PHP", projects: ["Online Voting System"] },
       ],
     },

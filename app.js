@@ -713,7 +713,9 @@
         "</p>" +
         "</div>" +
         '<div class="spotlight-links">' +
-        '<button type="button" class="spotlight-proj-btn" data-go="projects">Explore 10 Projects &rarr;</button>' +
+        '<button type="button" class="spotlight-proj-btn" data-go="projects">Explore ' +
+        PROJECTS.length +
+        " Projects &rarr;</button>" +
         '<button type="button" class="spotlight-proj-btn" data-go="experience">Edutrack Internship &rarr;</button>' +
         "</div>";
     }
