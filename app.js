@@ -6,10 +6,18 @@
 
   var PROFILE = data.PROFILE;
   var INTERNSHIP = data.INTERNSHIP;
+  var CERTIFICATIONS = data.CERTIFICATIONS;
   var PROJECTS = data.PROJECTS;
   var SKILL_CATEGORIES = data.SKILL_CATEGORIES;
 
-  var VALID_VIEWS = ["home", "projects", "experience", "skills", "contact"];
+  var VALID_VIEWS = [
+    "home",
+    "projects",
+    "experience",
+    "certifications",
+    "skills",
+    "contact",
+  ];
   var state = {
     view: "home",
     category: "All",
@@ -34,6 +42,13 @@
     showToast._t = setTimeout(function () {
       toast.hidden = true;
     }, 2400);
+  }
+
+  function getCategoryTone(cat) {
+    if (cat === "AI & Research") return "ai";
+    if (cat === "Full-Stack & MCP") return "fullstack";
+    if (cat === "Machine Learning") return "ml";
+    return "web";
   }
 
   /* ---------------- View Navigation ---------------- */
@@ -79,9 +94,7 @@
       var trigger = e.target.closest("[data-go]");
       if (!trigger) return;
       var target = trigger.getAttribute("data-go");
-      if (target) {
-        setView(target, true);
-      }
+      if (target) setView(target, true);
     });
 
     window.addEventListener("hashchange", function () {
@@ -152,7 +165,9 @@
           .join("");
 
         return (
-          '<article class="project-card">' +
+          '<article class="project-card" data-cat-tone="' +
+          getCategoryTone(p.category) +
+          '">' +
           '<div class="project-top">' +
           '<span class="project-cat">' +
           escapeHtml(p.category) +
@@ -162,8 +177,8 @@
           '<h3 class="project-title">' +
           escapeHtml(p.title) +
           "</h3>" +
-          '<p class="project-subtitle">' +
-          escapeHtml(p.subtitle) +
+          '<p class="project-tagline">' +
+          escapeHtml(p.tagline || p.subtitle) +
           "</p>" +
           '<p class="project-desc">' +
           escapeHtml(p.shortDesc) +
@@ -295,7 +310,7 @@
     }
   }
 
-  /* ---------------- Work Experience (Edutrack) ---------------- */
+  /* ---------------- Work Experience ---------------- */
   function renderExperience() {
     var card = document.getElementById("experienceCard");
     if (!card) return;
@@ -342,9 +357,7 @@
       escapeHtml(INTERNSHIP.role) +
       "</h3>" +
       '<p class="exp-sub">' +
-      escapeHtml(INTERNSHIP.project) +
-      " &mdash; " +
-      escapeHtml(INTERNSHIP.subtitle) +
+      escapeHtml(INTERNSHIP.tagline) +
       "</p>" +
       "</div>" +
       '<div class="exp-meta">' +
@@ -385,6 +398,47 @@
         renderExperience();
       });
     });
+  }
+
+  /* ---------------- Certifications ---------------- */
+  function renderCertifications() {
+    var wrap = document.getElementById("certificationsContainer");
+    if (!wrap || !CERTIFICATIONS) return;
+
+    if (!CERTIFICATIONS.items || CERTIFICATIONS.items.length === 0) {
+      wrap.innerHTML =
+        '<div class="cert-card-banner">' +
+        "<div>" +
+        "<h3>LinkedIn Licenses &amp; Certifications</h3>" +
+        "<p>" +
+        escapeHtml(CERTIFICATIONS.summary) +
+        " LinkedIn requires sign-in to view individual certificates automatically—open the live LinkedIn certifications page to inspect every credential.</p>" +
+        "</div>" +
+        '<a class="btn btn-primary" href="' +
+        escapeHtml(CERTIFICATIONS.linkedinUrl) +
+        '" target="_blank" rel="noopener noreferrer">View on LinkedIn &nearr;</a>' +
+        "</div>";
+      return;
+    }
+
+    wrap.innerHTML =
+      '<div class="certs-grid">' +
+      CERTIFICATIONS.items
+        .map(function (c) {
+          return (
+            '<article class="cert-item">' +
+            "<h3>" +
+            escapeHtml(c.title) +
+            "</h3>" +
+            "<p>" +
+            escapeHtml(c.issuer) +
+            (c.date ? " &middot; " + escapeHtml(c.date) : "") +
+            "</p>" +
+            "</article>"
+          );
+        })
+        .join("") +
+      "</div>";
   }
 
   /* ---------------- Skills ---------------- */
@@ -475,6 +529,7 @@
   renderProjectFilters();
   renderProjects();
   renderExperience();
+  renderCertifications();
   renderSkills();
   initUtilities();
   initViewRouting();

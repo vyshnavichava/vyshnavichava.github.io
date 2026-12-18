@@ -6,12 +6,12 @@
     <title>Vyshnavi Chava — Portfolio</title>
     <meta
       name="description"
-      content="Portfolio of Vyshnavi Chava — Projects, Edutrack Azure Internship, and Technical Skills."
+      content="Portfolio of Vyshnavi Chava — Projects, Edutrack Azure Internship, Certifications, Skills, and Contact."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -38,6 +38,7 @@
           <button type="button" class="nav-link active" data-go="home">Home</button>
           <button type="button" class="nav-link" data-go="projects">Projects</button>
           <button type="button" class="nav-link" data-go="experience">Work Experience</button>
+          <button type="button" class="nav-link" data-go="certifications">Certifications</button>
           <button type="button" class="nav-link" data-go="skills">Skills</button>
           <button type="button" class="nav-link" data-go="contact">Contact</button>
         </nav>
@@ -80,6 +81,7 @@
           <button type="button" class="nav-link active" data-go="home">Home</button>
           <button type="button" class="nav-link" data-go="projects">Projects</button>
           <button type="button" class="nav-link" data-go="experience">Work Experience</button>
+          <button type="button" class="nav-link" data-go="certifications">Certifications</button>
           <button type="button" class="nav-link" data-go="skills">Skills</button>
           <button type="button" class="nav-link" data-go="contact">Contact</button>
         </div>
@@ -87,10 +89,12 @@
     </header>
 
     <main class="main-stage">
-      <!-- PAGE 1: HOME (Name, Photo, Primary Buttons) -->
+      <!-- PAGE 1: HOME -->
       <section class="page-view active" id="view-home" aria-label="Home">
         <div class="container home-wrap">
           <div class="home-card">
+            <div class="home-accent-bar" aria-hidden="true"></div>
+
             <div class="photo-frame">
               <img
                 src="https://avatars.githubusercontent.com/u/204913405?v=4"
@@ -103,12 +107,15 @@
 
             <p class="home-kicker">SRM University-AP &middot; Portfolio</p>
             <h1 class="home-name">Vyshnavi Chava</h1>
+            <p class="home-tagline">
+              Turning deep learning research &amp; cloud engineering into dependable products.
+            </p>
             <p class="home-role">
-              AI Researcher, Full-Stack Developer &amp; Azure Cloud Engineer
+              AI Researcher &middot; Full-Stack Engineer &middot; Azure Data Specialist
             </p>
             <p class="home-bio">
-              Building deep learning vision models, full-stack TypeScript &amp; MCP
-              applications, and cloud-governed analytics solutions.
+              Undergraduate researcher building Vision Transformer segmentation systems,
+              Model Context Protocol (MCP) platforms, and governed Microsoft Azure analytics.
             </p>
 
             <div class="home-actions">
@@ -122,21 +129,39 @@
               <button type="button" class="btn btn-secondary" data-go="experience">
                 Work Experience
               </button>
+              <button type="button" class="btn btn-accent-soft" data-go="certifications">
+                Certifications
+              </button>
             </div>
 
-            <div class="home-sublinks">
-              <button type="button" class="subtle-link" data-go="skills">Technical Skills</button>
-              <span aria-hidden="true">&middot;</span>
-              <button type="button" class="subtle-link" data-go="contact">Contact</button>
-              <span aria-hidden="true">&middot;</span>
+            <div class="home-profiles" aria-label="External profiles">
               <a
-                class="subtle-link"
+                class="profile-chip profile-chip--linkedin"
+                href="https://www.linkedin.com/in/vyshnavichava"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn &nearr;
+              </a>
+              <a
+                class="profile-chip profile-chip--github"
                 href="https://github.com/vyshnavichava"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 GitHub &nearr;
               </a>
+              <a
+                class="profile-chip profile-chip--leetcode"
+                href="https://leetcode.com/u/vyshnavi_chava/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LeetCode &nearr;
+              </a>
+              <button type="button" class="profile-chip" data-go="contact">
+                Contact
+              </button>
             </div>
           </div>
         </div>
@@ -150,7 +175,7 @@
               <button type="button" class="back-link" data-go="home">&larr; Back to Home</button>
               <h2 class="page-title">Projects</h2>
               <p class="page-subtitle">
-                Selected engineering and research repositories from GitHub.
+                Research, full-stack MCP platforms, and machine learning systems from GitHub.
               </p>
             </div>
             <button type="button" class="btn btn-secondary" data-go="experience">
@@ -179,11 +204,11 @@
               <button type="button" class="back-link" data-go="projects">&larr; Back to Projects</button>
               <h2 class="page-title">Work Experience</h2>
               <p class="page-subtitle">
-                Cloud data engineering and analytics internship.
+                Enterprise student analytics and cloud governance on Microsoft Azure.
               </p>
             </div>
-            <button type="button" class="btn btn-secondary" data-go="skills">
-              Next: Skills &rarr;
+            <button type="button" class="btn btn-secondary" data-go="certifications">
+              Next: Certifications &rarr;
             </button>
           </div>
 
@@ -191,6 +216,33 @@
 
           <div class="page-footer-nav">
             <button type="button" class="btn btn-ghost" data-go="projects">&larr; Projects</button>
+            <button type="button" class="btn btn-primary" data-go="certifications">
+              Certifications &rarr;
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 4: CERTIFICATIONS -->
+      <section class="page-view" id="view-certifications" hidden aria-label="Certifications">
+        <div class="container page-container">
+          <div class="page-header">
+            <div>
+              <button type="button" class="back-link" data-go="experience">&larr; Back to Work Experience</button>
+              <h2 class="page-title">Certifications</h2>
+              <p class="page-subtitle">
+                Verified credentials &amp; licenses from LinkedIn.
+              </p>
+            </div>
+            <button type="button" class="btn btn-secondary" data-go="skills">
+              Next: Skills &rarr;
+            </button>
+          </div>
+
+          <div id="certificationsContainer"></div>
+
+          <div class="page-footer-nav">
+            <button type="button" class="btn btn-ghost" data-go="experience">&larr; Work Experience</button>
             <button type="button" class="btn btn-primary" data-go="skills">
               Technical Skills &rarr;
             </button>
@@ -198,15 +250,15 @@
         </div>
       </section>
 
-      <!-- PAGE 4: SKILLS -->
+      <!-- PAGE 5: SKILLS -->
       <section class="page-view" id="view-skills" hidden aria-label="Skills">
         <div class="container page-container">
           <div class="page-header">
             <div>
-              <button type="button" class="back-link" data-go="experience">&larr; Back to Work Experience</button>
+              <button type="button" class="back-link" data-go="certifications">&larr; Back to Certifications</button>
               <h2 class="page-title">Technical Skills</h2>
               <p class="page-subtitle">
-                Core technologies used across research, full-stack systems, and Azure cloud.
+                Core stack across deep learning, full-stack engineering, and Azure data platforms.
               </p>
             </div>
             <button type="button" class="btn btn-secondary" data-go="contact">
@@ -217,7 +269,7 @@
           <div class="skills-grid" id="skillsGrid"></div>
 
           <div class="page-footer-nav">
-            <button type="button" class="btn btn-ghost" data-go="experience">&larr; Work Experience</button>
+            <button type="button" class="btn btn-ghost" data-go="certifications">&larr; Certifications</button>
             <button type="button" class="btn btn-primary" data-go="contact">
               Contact &rarr;
             </button>
@@ -225,7 +277,7 @@
         </div>
       </section>
 
-      <!-- PAGE 5: CONTACT -->
+      <!-- PAGE 6: CONTACT -->
       <section class="page-view" id="view-contact" hidden aria-label="Contact">
         <div class="container page-container">
           <div class="page-header">
@@ -233,7 +285,7 @@
               <button type="button" class="back-link" data-go="skills">&larr; Back to Skills</button>
               <h2 class="page-title">Contact</h2>
               <p class="page-subtitle">
-                Open to software engineering, AI/ML research, and cloud data opportunities.
+                Let&rsquo;s connect for software engineering, AI research, and cloud roles.
               </p>
             </div>
             <button type="button" class="btn btn-secondary" data-go="home">
@@ -244,14 +296,36 @@
           <div class="contact-card">
             <div class="contact-row">
               <div>
-                <span class="contact-label">Email</span>
-                <a class="contact-value" href="mailto:vyshnavi_chava@srmap.edu.in">
-                  vyshnavi_chava@srmap.edu.in
+                <span class="contact-label">Personal Email</span>
+                <a class="contact-value" href="mailto:vyshnavichava27@gmail.com">
+                  vyshnavichava27@gmail.com
                 </a>
               </div>
-              <button type="button" class="btn btn-secondary btn-sm" id="copyEmailBtn">
+              <button type="button" class="btn btn-primary btn-sm" id="copyEmailBtn">
                 Copy Email
               </button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <a
+                  class="contact-value"
+                  href="https://www.linkedin.com/in/vyshnavichava"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  linkedin.com/in/vyshnavichava
+                </a>
+              </div>
+              <a
+                class="btn btn-secondary btn-sm"
+                href="https://www.linkedin.com/in/vyshnavichava"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Connect &nearr;
+              </a>
             </div>
 
             <div class="contact-row">
@@ -272,14 +346,38 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Open GitHub &nearr;
+                Repositories &nearr;
               </a>
             </div>
 
             <div class="contact-row">
               <div>
-                <span class="contact-label">Affiliation</span>
-                <span class="contact-value">SRM University-AP</span>
+                <span class="contact-label">LeetCode</span>
+                <a
+                  class="contact-value"
+                  href="https://leetcode.com/u/vyshnavi_chava/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  leetcode.com/u/vyshnavi_chava
+                </a>
+              </div>
+              <a
+                class="btn btn-secondary btn-sm"
+                href="https://leetcode.com/u/vyshnavi_chava/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Profile &nearr;
+              </a>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="contact-label">Academic Email &amp; Affiliation</span>
+                <span class="contact-value">
+                  vyshnavi_chava@srmap.edu.in &middot; SRM University-AP
+                </span>
               </div>
             </div>
           </div>

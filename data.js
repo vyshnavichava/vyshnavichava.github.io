@@ -1,378 +1,367 @@
 // Verified portfolio data for Vyshnavi Chava
-// Grounded strictly in GitHub repositories under https://github.com/vyshnavichava
 
 window.PORTFOLIO_DATA = {
   PROFILE: {
-  name: "Vyshnavi Chava",
-  monogram: "VC.",
-  initials: "VC",
-  headline: "AI Researcher, Full-Stack Developer & Cloud Data Engineer",
-  tagline:
-    "Building rigorous computer vision systems, Model Context Protocol (MCP) platforms, and Azure-backed analytics solutions.",
-  university: "SRM University-AP",
-  email: "vyshnavi_chava@srmap.edu.in",
-  github: "https://github.com/vyshnavichava",
-  githubHandle: "@vyshnavichava",
-  avatarUrl: "https://avatars.githubusercontent.com/u/204913405?v=4",
-  highlights: [
-    { value: "10+", label: "GitHub Projects", note: "AI, Full-Stack, Cloud & ML" },
-    { value: "79.85%", label: "BUSI Dice Score", note: "SCALE-Former (5-fold CV)" },
-    { value: "Azure", label: "Data Internship", note: "Edutrack Analytics Solution" },
-    { value: "3", label: "Live Deployments", note: "Vercel & Render Apps" },
-  ],
+    name: "Vyshnavi Chava",
+    monogram: "VC.",
+    tagline: "Turning deep learning research & cloud engineering into dependable products.",
+    role: "AI Researcher · Full-Stack Engineer · Azure Data Specialist",
+    bio: "Undergraduate researcher at SRM University-AP crafting Vision Transformer models, Model Context Protocol (MCP) platforms, and governed Microsoft Azure analytics.",
+    university: "SRM University-AP",
+    email: "vyshnavichava27@gmail.com",
+    academicEmail: "vyshnavi_chava@srmap.edu.in",
+    github: "https://github.com/vyshnavichava",
+    linkedin: "https://www.linkedin.com/in/vyshnavichava",
+    linkedinCerts: "https://www.linkedin.com/in/vyshnavichava/details/certifications/",
+    leetcode: "https://leetcode.com/u/vyshnavi_chava/",
+    avatarUrl: "https://avatars.githubusercontent.com/u/204913405?v=4",
   },
 
   INTERNSHIP: {
-  id: "edutrack",
-  role: "Azure Cloud & Data Analytics Intern",
-  project: "Edutrack",
-  subtitle: "An Azure-based student analytics solution",
-  period: "August 2025",
-  repoUrl: "https://github.com/vyshnavichava/Edutrack",
-  summary:
-    "Designed and implemented an end-to-end cloud student analytics platform on Microsoft Azure, unifying student progress tracking, enterprise identity & secret governance, relational database integration, and executive Power BI reporting.",
-  tabs: [
-    {
-      id: "overview",
-      label: "Overview & Impact",
-      title: "Unified Student Analytics & Progress Tracking",
-      description:
-        "Built a centralized analytics solution enabling educators and administrators to monitor student academic progress securely across structured relational data stores and visual dashboards.",
-      bullets: [
-        "Engineered student progress tracking workflows connecting Python analytics scripts directly to cloud-hosted relational databases.",
-        "Built executive-ready Power BI visualizations to surface cohort performance trends and student progress metrics.",
-        "Packaged and documented reproducible architecture deliverables for end-to-end cloud deployment.",
-      ],
-    },
-    {
-      id: "security",
-      label: "Cloud & Security",
-      title: "Enterprise Identity, Governance & Secret Management",
-      description:
-        "Implemented cloud-native security controls and data governance practices using core Microsoft Azure security services.",
-      bullets: [
-        "Configured Role-Based Access Control (RBAC) backed by Azure Active Directory (Azure AD) to enforce least-privilege access.",
-        "Managed database credentials and sensitive connection secrets securely through Azure Key Vault.",
-        "Integrated Azure Purview for metadata cataloging, lineage visibility, and cloud data governance.",
-      ],
-    },
-    {
-      id: "pipeline",
-      label: "Data & BI Stack",
-      title: "Relational Storage, Databricks & Power BI Integration",
-      description:
-        "Bridged Python-based data processing with enterprise relational engines and BI tooling.",
-      bullets: [
-        "Integrated Python pipelines with both Azure SQL Server and MySQL relational databases.",
-        "Utilized Azure Databricks, SQL Server Management Studio (SSMS), and VS Code for data transformation and querying.",
-        "Modeled curated tables for responsive Power BI reporting and interactive filtering.",
-      ],
-    },
-  ],
-  technologies: [
-    "Azure SQL",
-    "MySQL",
-    "Azure Active Directory",
-    "RBAC",
-    "Azure Key Vault",
-    "Azure Purview",
-    "Azure Databricks",
-    "Python",
-    "Power BI",
-    "SSMS",
-  ],
+    id: "edutrack",
+    role: "Azure Cloud & Data Analytics Intern",
+    project: "Edutrack",
+    tagline: "Enterprise student progress analytics governed on Microsoft Azure.",
+    period: "August 2025",
+    repoUrl: "https://github.com/vyshnavichava/Edutrack",
+    summary:
+      "Built an Azure-backed student analytics platform unifying relational academic data, role-based identity security, secret management, and Power BI decision dashboards.",
+    tabs: [
+      {
+        id: "overview",
+        label: "Overview & Impact",
+        title: "Centralized Student Progress Analytics",
+        description:
+          "Enabled structured tracking of student milestones through Python-to-SQL pipelines and interactive BI dashboards.",
+        bullets: [
+          "Connected Python analytics workflows directly to cloud-hosted relational databases for automated progress tracking.",
+          "Designed interactive Power BI reports highlighting cohort trends and student academic outcomes.",
+          "Documented and packaged the complete architecture for clean cloud handoff.",
+        ],
+      },
+      {
+        id: "security",
+        label: "Cloud & Security",
+        title: "Identity Governance & Secret Protection",
+        description:
+          "Applied defense-in-depth access control and metadata governance across the analytics stack.",
+        bullets: [
+          "Enforced Role-Based Access Control (RBAC) through Azure Active Directory (Azure AD).",
+          "Protected database credentials and sensitive keys with Azure Key Vault.",
+          "Cataloged and governed data assets using Microsoft Azure Purview.",
+        ],
+      },
+      {
+        id: "pipeline",
+        label: "Data & BI Stack",
+        title: "Azure SQL, MySQL, Databricks & Power BI",
+        description:
+          "Integrated multi-engine relational storage with scalable analytics and reporting tools.",
+        bullets: [
+          "Built Python integrations across both Azure SQL Server and MySQL.",
+          "Developed and queried datasets using Azure Databricks, SSMS, and VS Code.",
+          "Modeled clean analytical views feeding live Power BI visualizations.",
+        ],
+      },
+    ],
+    technologies: [
+      "Azure SQL",
+      "MySQL",
+      "Azure Active Directory",
+      "RBAC",
+      "Azure Key Vault",
+      "Azure Purview",
+      "Azure Databricks",
+      "Python",
+      "Power BI",
+      "SSMS",
+    ],
+  },
+
+  CERTIFICATIONS: {
+    summary:
+      "Professional licenses and technical certifications verified on LinkedIn.",
+    linkedinUrl: "https://www.linkedin.com/in/vyshnavichava/details/certifications/",
+    items: [],
   },
 
   PROJECTS: [
-  {
-    id: "scale-former",
-    title: "SCALE-Former",
-    subtitle: "Size-Conditioned Adaptive Lesion Extraction Transformer",
-    category: "AI & Research",
-    year: "2026",
-    featured: true,
-    shortDesc:
-      "Vision Transformer architecture for breast ultrasound tumor segmentation with FiLM size conditioning and duplicate-safe 5-fold validation.",
-    fullDesc:
-      "SCALE-Former addresses extreme tumor scale variability and benchmark data leakage in breast ultrasound segmentation. Built on a pretrained PVTv2-b1 encoder, it introduces Size-Adaptive Token Pooling Attention (SATPA), a Bottleneck Size Head with identity-initialized FiLM conditioning, and an endogenous Size-Aware Loss—evaluated under a forensic dHash duplicate-safe grouped 5-fold cross-validation protocol across 647 BUSI scans and zero-shot UDIAT generalization.",
-    highlights: [
-      "Achieved 79.85% pooled 5-fold Dice (71.42% IoU, 96.03% accuracy) on BUSI with 0 empty masks across all 647 scans.",
-      "Outperformed the published CMUNeXt baseline by +3.13% Dice (Wilcoxon p = 1.47e-11) and +4.03% Dice on the smallest tumor tercile.",
-      "Maintained 78.69% Dice with 0/815 empty masks on external zero-shot UDIAT evaluation (14.08M params, 10.93 GFLOPs on Tesla T4).",
-      "Conducted a dHash audit uncovering 166 leaked scans in naive splits (+1.84% artificial Dice inflation) and authored an IEEE conference paper & SRMAP UROP report.",
-    ],
-    tech: ["PyTorch", "Python", "Vision Transformer", "FiLM Conditioning", "Jupyter Notebook", "LaTeX"],
-    repoUrl: "https://github.com/vyshnavichava/SCALE-Former",
-    liveUrl: "https://scale-former.vercel.app",
-    extraUrl: "https://vyshnavichava.github.io/SCALE-Former/",
-    extraLabel: "Research Mirror",
-    metrics: [
-      { label: "Pooled Dice (BUSI)", value: "79.85%" },
-      { label: "Zero-Shot UDIAT", value: "78.69%" },
-      { label: "Empty Masks", value: "0 / 815" },
-    ],
-  },
-  {
-    id: "sopflow",
-    title: "SOPFlow",
-    subtitle: "Remote MCP Server & SaaS Checklist Platform",
-    category: "Full-Stack & MCP",
-    year: "2026",
-    featured: true,
-    shortDesc:
-      "SaaS platform turning Claude conversations into persistent Standard Operating Procedures via a remote OAuth 2.1 MCP server.",
-    fullDesc:
-      "SOPFlow enables users to generate structured Standard Operating Procedures directly inside Claude via a remote Model Context Protocol (MCP) server, refine them in a full-stack web dashboard, and publish shareable interactive checklists with live completion tracking—without embedding external AI keys.",
-    highlights: [
-      "Implemented a genuine remote Streamable HTTP MCP server (/mcp) using the official @modelcontextprotocol/sdk exposing create_sop, list_sops, get_sop, and update_sop.",
-      "Built full OAuth 2.1 authentication compliant with RFC 9728, RFC 8414, RFC 7591 Dynamic Client Registration, and PKCE S256.",
-      "Architected a single-service Express + TypeScript backend serving REST endpoints, MCP transport, and a React 19 + Tailwind CSS frontend.",
-      "Supported PostgreSQL in production with automatic built-in Node SQLite (node:sqlite) fallback for zero-config local execution.",
-    ],
-    tech: ["TypeScript", "React 19", "Node.js", "Express", "MCP SDK", "OAuth 2.1", "PostgreSQL", "Tailwind CSS"],
-    repoUrl: "https://github.com/vyshnavichava/sopflow",
-    liveUrl: null,
-    metrics: [
-      { label: "MCP Tools", value: "4 Tools" },
-      { label: "Auth Standard", value: "OAuth 2.1" },
-      { label: "Primary Lang", value: "TypeScript" },
-    ],
-  },
-  {
-    id: "edureach-platform",
-    title: "EduReach Platform",
-    subtitle: "RAG-Powered College Guidance & Voice Outreach App",
-    category: "Full-Stack & MCP",
-    year: "2026",
-    featured: true,
-    shortDesc:
-      "Full-stack college guidance platform featuring RAG knowledge chat via Google Generative AI embeddings and Vapi outbound calling.",
-    fullDesc:
-      "EduReach is a modern college and admission guidance application pairing a responsive React 19 + TypeScript client with an Express/MongoDB backend. It integrates LangChain RAG retrieval, Google Generative AI embeddings, user authentication, and automated outbound calling via Vapi.",
-    highlights: [
-      "Built a full-stack TypeScript architecture with React 19, Vite, Tailwind CSS, Express.js, and MongoDB/Mongoose.",
-      "Implemented automated knowledge-base ingestion and RAG chat retrieval powered by LangChain and Google Generative AI embeddings.",
-      "Integrated JWT-based user authentication, course discovery workflows, and Vapi outbound calling with graceful development fallback.",
-    ],
-    tech: ["React 19", "TypeScript", "Express.js", "MongoDB", "LangChain", "Google GenAI", "Vapi", "Tailwind CSS"],
-    repoUrl: "https://github.com/vyshnavichava/edureach-platform",
-    liveUrl: "https://edureach-platform-five.vercel.app",
-    metrics: [
-      { label: "Architecture", value: "MERN + TS" },
-      { label: "AI Pipeline", value: "LangChain RAG" },
-      { label: "Deployment", value: "Vercel" },
-    ],
-  },
-  {
-    id: "medicinal-plant-vit",
-    title: "MedicinalPlantViT",
-    subtitle: "Vision Transformer Leaf Classifier & Botanical Dashboard",
-    category: "AI & Research",
-    year: "2026",
-    featured: true,
-    shortDesc:
-      "Streamlit computer vision app classifying medicinal plant species from leaf images using a fine-tuned Vision Transformer (ViT).",
-    fullDesc:
-      "MedicinalPlantViT provides an interactive botanical recognition dashboard powered by PyTorch and Vision Transformers. Users upload leaf images to receive species predictions, confidence metrics, top-3 probabilities, and structured medicinal usage and cultivation guides.",
-    highlights: [
-      "Fine-tuned a Vision Transformer (ViT) classifier on the curated Herbify-Dataset across medicinal plant species.",
-      "Built modular training, evaluation, label encoding, and inference pipelines in Python and PyTorch.",
-      "Created a responsive Streamlit dashboard displaying scientific/common names, prediction latency, top-3 classes, and expandable botanical uses.",
-    ],
-    tech: ["Python", "PyTorch", "Vision Transformer", "Streamlit", "scikit-learn", "Pandas", "NumPy"],
-    repoUrl: "https://github.com/vyshnavichava/MedicinalPlantViT",
-    liveUrl: null,
-    metrics: [
-      { label: "Backbone", value: "ViT" },
-      { label: "Interface", value: "Streamlit" },
-      { label: "Output", value: "Top-3 + Uses" },
-    ],
-  },
-  {
-    id: "open-webui",
-    title: "Open-WebUI",
-    subtitle: "Next.js 15 Conversational AI Workspace",
-    category: "Full-Stack & MCP",
-    year: "2026",
-    featured: false,
-    shortDesc:
-      "Modern Next.js 15 & React 19 conversational AI interface integrating Vercel AI SDK, Groq SDK, Clerk auth, and MongoDB.",
-    fullDesc:
-      "A full-featured conversational web interface built on Next.js 15 (Turbopack) and React 19, combining low-latency LLM streaming with Clerk authentication, Redis caching, cloud media uploads, and persistent MongoDB chat storage.",
-    highlights: [
-      "Integrated Vercel AI SDK and Groq SDK with token counting utilities (gpt-tokenizer) for responsive streaming chat.",
-      "Implemented authentication with Clerk, persistent storage via Mongoose/MongoDB, and caching with IORedis.",
-      "Added cloud media upload workflows via Uploadcare and Cloudinary styled with Tailwind CSS v4.",
-    ],
-    tech: ["Next.js 15", "React 19", "JavaScript", "Tailwind CSS 4", "Clerk", "Groq SDK", "MongoDB", "Redis"],
-    repoUrl: "https://github.com/vyshnavichava/Open-WebUI",
-    liveUrl: null,
-    metrics: [
-      { label: "Framework", value: "Next.js 15" },
-      { label: "Inference", value: "Groq + AI SDK" },
-      { label: "Auth", value: "Clerk" },
-    ],
-  },
-  {
-    id: "fertilizer-recommendation",
-    title: "Fertilizer Recommendation System",
-    subtitle: "Precision Agriculture ML Web App",
-    category: "Machine Learning",
-    year: "2026",
-    featured: false,
-    shortDesc:
-      "Flask ML web app predicting optimal fertilizers from soil nutrients (N, P, K), crop type, and environmental conditions.",
-    fullDesc:
-      "A precision-agriculture decision support web application trained on soil and crop parameters—Nitrogen, Potassium, Phosphorous, temperature, humidity, moisture, soil type, and crop type—delivering instant fertilizer recommendations with confidence scores.",
-    highlights: [
-      "Benchmarked Decision Tree (100%), Random Forest (95%), Logistic Regression (90%), and KNN (60%) classifiers on the Kaggle Fertilizer Prediction dataset.",
-      "Built modular training and inference scripts paired with a responsive Flask + Bootstrap 5 web interface.",
-      "Deployed publicly on Render for live browser-based agronomic predictions.",
-    ],
-    tech: ["Python", "Flask", "Scikit-learn", "Pandas", "NumPy", "Bootstrap 5"],
-    repoUrl: "https://github.com/vyshnavichava/Fertilizer-Recommendation-System",
-    liveUrl: "https://fertilizer-recommendation-system-7moh.onrender.com",
-    metrics: [
-      { label: "Top Accuracy", value: "100% (DT)" },
-      { label: "Features", value: "8 Inputs" },
-      { label: "Deployment", value: "Render" },
-    ],
-  },
-  {
-    id: "fraud-detection",
-    title: "Online Payment Fraud Detection",
-    subtitle: "Financial Anomaly Classification Pipeline",
-    category: "Machine Learning",
-    year: "2026",
-    featured: false,
-    shortDesc:
-      "Supervised machine learning classification workflow designed to identify fraudulent online payment transactions.",
-    fullDesc:
-      "An applied machine learning project focused on analyzing digital payment attributes and transaction patterns to detect anomalous and fraudulent payment activity.",
-    highlights: [
-      "Structured feature preprocessing and supervised classification workflows for imbalanced financial transaction data.",
-      "Packaged project code and model evaluation notebooks for reproducible execution.",
-    ],
-    tech: ["Python", "Machine Learning", "Data Preprocessing"],
-    repoUrl: "https://github.com/vyshnavichava/online-payment-fraud-detection-using-ml",
-    liveUrl: null,
-  },
-  {
-    id: "online-voting-system",
-    title: "Online Voting System",
-    subtitle: "PHP & MySQL Electronic Ballot Application",
-    category: "Web Development",
-    year: "2026",
-    featured: false,
-    shortDesc:
-      "Database-backed electronic voting portal developed with PHP and MySQL for voter verification and ballot tallying.",
-    fullDesc:
-      "A classic server-rendered web application engineered with PHP and MySQL to manage voter registration, authentication, candidate listings, and real-time vote recording.",
-    highlights: [
-      "Designed relational MySQL schemas to track voters, candidates, and single-vote integrity.",
-      "Implemented PHP server-side form handling and session-driven voting workflows.",
-    ],
-    tech: ["PHP", "MySQL", "HTML", "CSS"],
-    repoUrl: "https://github.com/vyshnavichava/Online-voting-system",
-    liveUrl: null,
-  },
-  {
-    id: "disney-movies-website",
-    title: "Disney Movies Showcase",
-    subtitle: "Responsive Frontend & Themeable Catalog",
-    category: "Web Development",
-    year: "2025",
-    featured: false,
-    shortDesc:
-      "Interactive HTML/CSS/JS catalog featuring scroll-adaptive navigation, real-time search filtering, and dark/light mode.",
-    fullDesc:
-      "A responsive web experience showcasing classic UI engineering fundamentals: a fixed scroll-resizing navigation bar, animated hero section, instant case-insensitive title search, and one-click dark/light theme switching.",
-    highlights: [
-      "Built dynamic scroll-responsive navigation and animated full-screen hero typography.",
-      "Implemented client-side real-time case-insensitive filtering and full dark/light CSS theme toggling.",
-    ],
-    tech: ["HTML5", "CSS3", "JavaScript"],
-    repoUrl: "https://github.com/vyshnavichava/disney-Movies-website",
-    liveUrl: null,
-  },
-  {
-    id: "counter-app",
-    title: "Interactive Counter Utility",
-    subtitle: "DOM State & Bootstrap Micro-App",
-    category: "Web Development",
-    year: "2025",
-    featured: false,
-    shortDesc:
-      "Clean JavaScript DOM state management utility with increment, decrement, and reset controls styled with Bootstrap.",
-    fullDesc:
-      "A lightweight frontend utility demonstrating crisp DOM manipulation, responsive flex alignment with Bootstrap, and accessible state reset controls.",
-    highlights: [
-      "Implemented clean event-driven state updates and color-coded value feedback in vanilla JavaScript.",
-    ],
-    tech: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-    repoUrl: "https://github.com/vyshnavichava/counter",
-    liveUrl: null,
-  },
+    {
+      id: "scale-former",
+      title: "SCALE-Former",
+      subtitle: "Breast Ultrasound Tumor Segmentation Transformer",
+      tagline: "Size-conditioned Vision Transformer with duplicate-safe 5-fold validation.",
+      category: "AI & Research",
+      year: "2026",
+      shortDesc:
+        "PVTv2-b1 segmentation architecture featuring Size-Adaptive Token Pooling Attention and FiLM size conditioning across 647 BUSI & 163 UDIAT scans.",
+      fullDesc:
+        "SCALE-Former tackles extreme tumor scale variance and benchmark data leakage in breast ultrasound segmentation. It combines a pretrained PVTv2-b1 encoder, SATPA attention, an identity-initialized FiLM Bottleneck Size Head, and Size-Aware Loss under a strict dHash duplicate-safe 5-fold protocol.",
+      highlights: [
+        "79.85% pooled 5-fold Dice (71.42% IoU, 96.03% accuracy) on BUSI with zero empty masks.",
+        "+3.13% Dice over CMUNeXt (p = 1.47e-11) and +4.03% Dice on the smallest tumor tercile.",
+        "78.69% zero-shot Dice with 0/815 empty masks on external UDIAT (14.08M params, 10.93 GFLOPs).",
+        "Identified 166 leaked scans in naive BUSI splits (+1.84% inflation) in an IEEE conference & UROP paper.",
+      ],
+      tech: ["PyTorch", "Python", "Vision Transformer", "FiLM Conditioning", "LaTeX"],
+      repoUrl: "https://github.com/vyshnavichava/SCALE-Former",
+      liveUrl: "https://scale-former.vercel.app",
+      metrics: [
+        { label: "BUSI Dice", value: "79.85%" },
+        { label: "UDIAT Zero-Shot", value: "78.69%" },
+        { label: "Empty Masks", value: "0 / 815" },
+      ],
+    },
+    {
+      id: "sopflow",
+      title: "SOPFlow",
+      subtitle: "Remote MCP Server & SaaS Checklist Platform",
+      tagline: "Turn Claude conversations into persistent, shareable SOP checklists.",
+      category: "Full-Stack & MCP",
+      year: "2026",
+      shortDesc:
+        "Full-stack TypeScript SaaS exposing a Streamable HTTP MCP server with OAuth 2.1 (PKCE + DCR) and an interactive React 19 dashboard.",
+      fullDesc:
+        "SOPFlow bridges Claude conversations and operational execution via a remote Model Context Protocol (MCP) server at /mcp, allowing teams to draft, refine, and publish live-tracked SOP checklists without embedding external AI keys.",
+      highlights: [
+        "Remote @modelcontextprotocol/sdk server exposing create_sop, list_sops, get_sop, and update_sop.",
+        "Full OAuth 2.1 support (RFC 9728, RFC 8414, RFC 7591 Dynamic Client Registration, PKCE S256).",
+        "Single-service Express + React 19 + Tailwind CSS architecture with PostgreSQL & SQLite fallback.",
+      ],
+      tech: ["TypeScript", "React 19", "Express", "MCP SDK", "OAuth 2.1", "PostgreSQL"],
+      repoUrl: "https://github.com/vyshnavichava/sopflow",
+      liveUrl: null,
+      metrics: [
+        { label: "MCP Tools", value: "4 Tools" },
+        { label: "Security", value: "OAuth 2.1" },
+        { label: "Language", value: "TypeScript" },
+      ],
+    },
+    {
+      id: "edureach-platform",
+      title: "EduReach Platform",
+      subtitle: "RAG-Driven College Guidance & Voice Outreach",
+      tagline: "AI admission assistant powered by LangChain RAG, MongoDB, and Vapi calls.",
+      category: "Full-Stack & MCP",
+      year: "2026",
+      shortDesc:
+        "MERN + TypeScript guidance platform combining Google Generative AI embeddings chat, course discovery, and Vapi outbound voice support.",
+      fullDesc:
+        "EduReach pairs a responsive React 19 client with a TypeScript/Express backend, automating knowledge-base ingestion into MongoDB and powering conversational admissions guidance alongside outbound calling.",
+      highlights: [
+        "Automated knowledge-base retrieval using LangChain and Google Generative AI embeddings.",
+        "JWT-secured authentication, responsive course discovery UI, and Vapi outbound calling integration.",
+      ],
+      tech: ["React 19", "TypeScript", "Express.js", "MongoDB", "LangChain", "Google GenAI"],
+      repoUrl: "https://github.com/vyshnavichava/edureach-platform",
+      liveUrl: "https://edureach-platform-five.vercel.app",
+      metrics: [
+        { label: "Stack", value: "MERN + TS" },
+        { label: "AI Engine", value: "LangChain RAG" },
+        { label: "Hosted", value: "Vercel" },
+      ],
+    },
+    {
+      id: "medicinal-plant-vit",
+      title: "MedicinalPlantViT",
+      subtitle: "Botanical Leaf Recognition Dashboard",
+      tagline: "Fine-tuned Vision Transformer identifying medicinal flora from leaf imagery.",
+      category: "AI & Research",
+      year: "2026",
+      shortDesc:
+        "Streamlit + PyTorch Vision Transformer app predicting species, top-3 confidence scores, and expandable medicinal & cultivation guides.",
+      fullDesc:
+        "Trained on the curated Herbify-Dataset, MedicinalPlantViT delivers rapid leaf classification with confidence metrics, prediction latency tracking, and structured ethnobotanical profiles.",
+      highlights: [
+        "Fine-tuned Vision Transformer classification pipeline with modular training and evaluation scripts.",
+        "Interactive Streamlit dashboard displaying scientific/common names, top-3 predictions, and medicinal uses.",
+      ],
+      tech: ["Python", "PyTorch", "Vision Transformer", "Streamlit", "scikit-learn"],
+      repoUrl: "https://github.com/vyshnavichava/MedicinalPlantViT",
+      liveUrl: null,
+      metrics: [
+        { label: "Backbone", value: "ViT" },
+        { label: "Interface", value: "Streamlit" },
+        { label: "Predictions", value: "Top-3" },
+      ],
+    },
+    {
+      id: "open-webui",
+      title: "Open-WebUI",
+      subtitle: "Next.js 15 Conversational AI Workspace",
+      tagline: "Streaming LLM workspace with Clerk auth, Groq inference, and Redis.",
+      category: "Full-Stack & MCP",
+      year: "2026",
+      shortDesc:
+        "Next.js 15 & React 19 chat workspace integrating Vercel AI SDK, Groq SDK, Clerk authentication, MongoDB, Redis, and cloud media.",
+      fullDesc:
+        "Modern web interface engineered with Next.js 15 Turbopack, Tailwind CSS v4, streaming LLM responses, token accounting, and persistent MongoDB + Redis backing.",
+      highlights: [
+        "Streaming AI workflows powered by Vercel AI SDK and Groq SDK with token estimation.",
+        "Clerk auth, Mongoose/MongoDB persistence, IORedis caching, and Cloudinary/Uploadcare uploads.",
+      ],
+      tech: ["Next.js 15", "React 19", "Tailwind CSS 4", "Clerk", "Groq SDK", "MongoDB"],
+      repoUrl: "https://github.com/vyshnavichava/Open-WebUI",
+      liveUrl: null,
+      metrics: [
+        { label: "Framework", value: "Next.js 15" },
+        { label: "Streaming", value: "Groq + AI SDK" },
+        { label: "Auth", value: "Clerk" },
+      ],
+    },
+    {
+      id: "fertilizer-recommendation",
+      title: "Fertilizer Recommendation System",
+      subtitle: "Precision Agriculture ML Predictor",
+      tagline: "Soil nutrient & weather-aware fertilizer recommendation deployed on Render.",
+      category: "Machine Learning",
+      year: "2026",
+      shortDesc:
+        "Flask ML application predicting optimal fertilizers with confidence scores across 8 soil, nutrient (N-P-K), crop, and climate inputs.",
+      fullDesc:
+        "Evaluated Decision Tree, Random Forest, Logistic Regression, and KNN models on agricultural datasets and wrapped the inference pipeline in a clean Bootstrap 5 + Flask web app.",
+      highlights: [
+        "Benchmarked Decision Tree (100%), Random Forest (95%), Logistic Regression (90%), and KNN (60%).",
+        "Deployed live on Render for real-time agronomic recommendations.",
+      ],
+      tech: ["Python", "Flask", "Scikit-learn", "Pandas", "Bootstrap 5"],
+      repoUrl: "https://github.com/vyshnavichava/Fertilizer-Recommendation-System",
+      liveUrl: "https://fertilizer-recommendation-system-7moh.onrender.com",
+      metrics: [
+        { label: "Top Accuracy", value: "100% (DT)" },
+        { label: "Inputs", value: "8 Features" },
+        { label: "Hosted", value: "Render" },
+      ],
+    },
+    {
+      id: "fraud-detection",
+      title: "Online Payment Fraud Detection",
+      subtitle: "Transaction Anomaly Classification",
+      tagline: "Supervised ML pipeline for identifying suspicious digital payment activity.",
+      category: "Machine Learning",
+      year: "2026",
+      shortDesc:
+        "Machine learning workflow analyzing payment features and transaction behavior to flag fraudulent online payments.",
+      fullDesc:
+        "Applied supervised learning techniques for feature preprocessing and anomaly classification on imbalanced financial payment records.",
+      highlights: [
+        "Built end-to-end preprocessing and binary fraud classification workflows in Python.",
+      ],
+      tech: ["Python", "Machine Learning", "Data Analysis"],
+      repoUrl: "https://github.com/vyshnavichava/online-payment-fraud-detection-using-ml",
+      liveUrl: null,
+    },
+    {
+      id: "online-voting-system",
+      title: "Online Voting System",
+      subtitle: "PHP & MySQL Electronic Ballot Portal",
+      tagline: "Relational database-backed digital ballot and voter verification web app.",
+      category: "Web Development",
+      year: "2026",
+      shortDesc:
+        "Server-rendered electronic voting application using PHP and MySQL for voter authentication, candidate display, and tallying.",
+      fullDesc:
+        "Designed relational MySQL schemas and PHP session workflows to enforce single-vote integrity and transparent ballot counting.",
+      highlights: [
+        "Implemented MySQL-backed voter/candidate persistence and PHP form validation.",
+      ],
+      tech: ["PHP", "MySQL", "HTML", "CSS"],
+      repoUrl: "https://github.com/vyshnavichava/Online-voting-system",
+      liveUrl: null,
+    },
+    {
+      id: "disney-movies-website",
+      title: "Disney Movies Showcase",
+      subtitle: "Responsive Catalog with Live Search & Theme Toggle",
+      tagline: "Dynamic scroll-shrinking navbar, instant search filtering, and dark/light modes.",
+      category: "Web Development",
+      year: "2025",
+      shortDesc:
+        "Frontend showcase featuring a scroll-adaptive sticky navbar, animated hero banner, real-time title filtering, and one-click theme toggle.",
+      fullDesc:
+        "Crafted responsive vanilla HTML, CSS, and JavaScript interactions with smooth hover transitions and instant case-insensitive catalog search.",
+      highlights: [
+        "Built live case-insensitive search filtering and full dark/light CSS theme switching.",
+      ],
+      tech: ["HTML5", "CSS3", "JavaScript"],
+      repoUrl: "https://github.com/vyshnavichava/disney-Movies-website",
+      liveUrl: null,
+    },
+    {
+      id: "counter-app",
+      title: "Interactive Counter Utility",
+      subtitle: "DOM State & Bootstrap Micro-App",
+      tagline: "Lightweight JavaScript state-control app with responsive Bootstrap styling.",
+      category: "Web Development",
+      year: "2025",
+      shortDesc:
+        "Minimalist browser counter demonstrating clean DOM event handling, reset controls, and color-coded state feedback.",
+      fullDesc:
+        "Clean HTML, CSS, Bootstrap, and JavaScript micro-project focused on responsive layout and instant DOM updates.",
+      highlights: [
+        "Event-driven increment, decrement, and reset controls with visual feedback.",
+      ],
+      tech: ["HTML", "CSS", "JavaScript", "Bootstrap"],
+      repoUrl: "https://github.com/vyshnavichava/counter",
+      liveUrl: null,
+    },
   ],
 
   SKILL_CATEGORIES: [
-  {
-    id: "ai-ml",
-    name: "AI, Deep Learning & ML",
-    summary: "Computer vision transformers, medical segmentation, RAG pipelines, and classical ML.",
-    skills: [
-      { name: "PyTorch", projects: ["SCALE-Former", "MedicinalPlantViT"] },
-      { name: "Vision Transformers (ViT / PVTv2)", projects: ["SCALE-Former", "MedicinalPlantViT"] },
-      { name: "Scikit-learn", projects: ["Fertilizer Recommendation System", "MedicinalPlantViT"] },
-      { name: "LangChain & RAG", projects: ["EduReach Platform"] },
-      { name: "Google Generative AI", projects: ["EduReach Platform"] },
-      { name: "Pandas & NumPy", projects: ["Fertilizer Recommendation System", "MedicinalPlantViT"] },
-      { name: "Medical Image Segmentation", projects: ["SCALE-Former"] },
-      { name: "Model Context Protocol (MCP)", projects: ["SOPFlow"] },
-    ],
-  },
-  {
-    id: "fullstack",
-    name: "Full-Stack & Web Engineering",
-    summary: "Modern TypeScript frontends, Node/Express APIs, OAuth 2.1, and responsive UI systems.",
-    skills: [
-      { name: "TypeScript", projects: ["SOPFlow", "EduReach Platform"] },
-      { name: "React 19", projects: ["SOPFlow", "EduReach Platform", "Open-WebUI"] },
-      { name: "Next.js 15", projects: ["Open-WebUI"] },
-      { name: "Node.js & Express", projects: ["SOPFlow", "EduReach Platform"] },
-      { name: "Tailwind CSS", projects: ["SOPFlow", "EduReach Platform", "Open-WebUI"] },
-      { name: "Flask & Streamlit", projects: ["Fertilizer Recommendation System", "MedicinalPlantViT"] },
-      { name: "HTML5 / CSS3 / JS", projects: ["Disney Movies Showcase", "Interactive Counter Utility", "Open-WebUI"] },
-      { name: "PHP", projects: ["Online Voting System"] },
-    ],
-  },
-  {
-    id: "cloud-data",
-    name: "Cloud, Data & Databases",
-    summary: "Microsoft Azure analytics, enterprise security, SQL/NoSQL modeling, and BI.",
-    skills: [
-      { name: "Microsoft Azure (AD, RBAC, Key Vault)", projects: ["Edutrack"] },
-      { name: "Azure Purview & Databricks", projects: ["Edutrack"] },
-      { name: "Azure SQL & SQL Server (SSMS)", projects: ["Edutrack"] },
-      { name: "Power BI", projects: ["Edutrack"] },
-      { name: "PostgreSQL & SQLite", projects: ["SOPFlow"] },
-      { name: "MongoDB & Mongoose", projects: ["EduReach Platform", "Open-WebUI"] },
-      { name: "MySQL", projects: ["Edutrack", "Online Voting System"] },
-      { name: "Redis (IORedis)", projects: ["Open-WebUI"] },
-    ],
-  },
-  {
-    id: "languages-tools",
-    name: "Languages, Auth & Research Tools",
-    summary: "Core programming languages, security protocols, and academic publication workflows.",
-    skills: [
-      { name: "Python", projects: ["SCALE-Former", "Edutrack", "MedicinalPlantViT", "Fertilizer Recommendation System"] },
-      { name: "SQL", projects: ["Edutrack", "Online Voting System", "SOPFlow"] },
-      { name: "OAuth 2.1 / PKCE / Clerk / JWT", projects: ["SOPFlow", "Open-WebUI", "EduReach Platform"] },
-      { name: "LaTeX & IEEE Research Writing", projects: ["SCALE-Former"] },
-      { name: "Git, GitHub & Vercel / Render", projects: ["SCALE-Former", "EduReach Platform", "SOPFlow"] },
-      { name: "VS Code & Jupyter", projects: ["Edutrack", "SCALE-Former"] },
-    ],
-  },
+    {
+      id: "ai-ml",
+      name: "AI, Deep Learning & ML",
+      summary: "Vision Transformers, medical segmentation, RAG pipelines, and classical ML.",
+      skills: [
+        { name: "PyTorch", projects: ["SCALE-Former", "MedicinalPlantViT"] },
+        { name: "Vision Transformers (ViT / PVTv2)", projects: ["SCALE-Former", "MedicinalPlantViT"] },
+        { name: "Scikit-learn", projects: ["Fertilizer Recommendation System", "MedicinalPlantViT"] },
+        { name: "LangChain & RAG", projects: ["EduReach Platform"] },
+        { name: "Google Generative AI", projects: ["EduReach Platform"] },
+        { name: "Pandas & NumPy", projects: ["Fertilizer Recommendation System", "MedicinalPlantViT"] },
+        { name: "Model Context Protocol (MCP)", projects: ["SOPFlow"] },
+      ],
+    },
+    {
+      id: "fullstack",
+      name: "Full-Stack & Web Engineering",
+      summary: "TypeScript apps, React 19 / Next.js 15, Node/Express APIs, and OAuth 2.1.",
+      skills: [
+        { name: "TypeScript", projects: ["SOPFlow", "EduReach Platform"] },
+        { name: "React 19 & Next.js 15", projects: ["SOPFlow", "EduReach Platform", "Open-WebUI"] },
+        { name: "Node.js & Express", projects: ["SOPFlow", "EduReach Platform"] },
+        { name: "Tailwind CSS", projects: ["SOPFlow", "EduReach Platform", "Open-WebUI"] },
+        { name: "Flask & Streamlit", projects: ["Fertilizer Recommendation System", "MedicinalPlantViT"] },
+        { name: "HTML5 / CSS3 / JS", projects: ["Disney Movies Showcase", "Interactive Counter Utility"] },
+        { name: "PHP", projects: ["Online Voting System"] },
+      ],
+    },
+    {
+      id: "cloud-data",
+      name: "Azure Cloud, Data & Databases",
+      summary: "Enterprise cloud governance, identity security, relational/NoSQL databases, and BI.",
+      skills: [
+        { name: "Azure AD, RBAC & Key Vault", projects: ["Edutrack"] },
+        { name: "Azure Purview & Databricks", projects: ["Edutrack"] },
+        { name: "Azure SQL & SQL Server", projects: ["Edutrack"] },
+        { name: "Power BI", projects: ["Edutrack"] },
+        { name: "PostgreSQL & SQLite", projects: ["SOPFlow"] },
+        { name: "MongoDB & Redis", projects: ["EduReach Platform", "Open-WebUI"] },
+        { name: "MySQL", projects: ["Edutrack", "Online Voting System"] },
+      ],
+    },
+    {
+      id: "languages-tools",
+      name: "Languages, Auth & Research",
+      summary: "Core languages, security protocols, problem solving, and academic writing.",
+      skills: [
+        { name: "Python", projects: ["SCALE-Former", "Edutrack", "MedicinalPlantViT"] },
+        { name: "SQL", projects: ["Edutrack", "Online Voting System"] },
+        { name: "OAuth 2.1 / PKCE / Clerk / JWT", projects: ["SOPFlow", "Open-WebUI", "EduReach Platform"] },
+        { name: "LaTeX & IEEE Research Writing", projects: ["SCALE-Former"] },
+        { name: "Git, GitHub, Vercel & Render", projects: ["SCALE-Former", "EduReach Platform"] },
+        { name: "DSA & Problem Solving (LeetCode)", projects: [] },
+      ],
+    },
   ],
 };
