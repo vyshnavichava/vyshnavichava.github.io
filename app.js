@@ -18,10 +18,19 @@
     "skills",
     "contact",
   ];
+  var DOMAIN_COLORS = {
+    "ai-ml": "var(--accent)",
+    fullstack: "var(--sage)",
+    "cloud-data": "var(--brass)",
+    "languages-tools": "var(--plum)",
+  };
+
   var state = {
     view: "home",
     category: "All",
     internTab: INTERNSHIP.tabs[0].id,
+    activeSkillDomain: "all",
+    selectedSkill: null,
   };
 
   function escapeHtml(str) {
@@ -108,6 +117,133 @@
     setView(VALID_VIEWS.indexOf(initial) !== -1 ? initial : "home", false);
   }
 
+  /* ---------------- Project SVG Visuals ---------------- */
+  function renderProjectVisual(p) {
+    if (p.id === "scale-former") {
+      return (
+        '<svg viewBox="0 0 320 90" aria-hidden="true">' +
+        '<text x="10" y="20" font-family="JetBrains Mono, monospace" font-size="10" fill="currentColor" opacity="0.7">BUSI Dice</text>' +
+        '<rect class="vis-bar" x="85" y="10" width="165" height="14" rx="4" fill="var(--accent)"></rect>' +
+        '<text x="258" y="21" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="var(--accent)">79.85%</text>' +
+        '<text x="10" y="47" font-family="JetBrains Mono, monospace" font-size="10" fill="currentColor" opacity="0.7">UDIAT ZS</text>' +
+        '<rect class="vis-bar" x="85" y="37" width="158" height="14" rx="4" fill="var(--sage)"></rect>' +
+        '<text x="250" y="48" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="var(--sage)">78.69%</text>' +
+        '<text x="10" y="74" font-family="JetBrains Mono, monospace" font-size="10" fill="currentColor" opacity="0.7">CMUNeXt</text>' +
+        '<rect class="vis-bar" x="85" y="64" width="142" height="14" rx="4" fill="var(--border-strong)"></rect>' +
+        '<text x="234" y="75" font-family="JetBrains Mono, monospace" font-size="10" fill="currentColor" opacity="0.75">76.72%</text>' +
+        "</svg>"
+      );
+    }
+
+    if (p.id === "sopflow") {
+      return (
+        '<svg viewBox="0 0 320 90" aria-hidden="true">' +
+        '<rect x="12" y="26" width="76" height="38" rx="8" fill="var(--surface)" stroke="var(--sage)" stroke-width="1.5"></rect>' +
+        '<text x="50" y="49" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="var(--sage)" font-weight="600">Claude</text>' +
+        '<line x1="88" y1="45" x2="118" y2="45" stroke="var(--sage)" stroke-width="1.8" stroke-dasharray="3 3"></line>' +
+        '<rect x="118" y="22" width="84" height="46" rx="8" fill="var(--sage)" ></rect>' +
+        '<text x="160" y="42" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#fff" font-weight="600">/mcp</text>' +
+        '<text x="160" y="57" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#fff" opacity="0.9">OAuth 2.1</text>' +
+        '<line x1="202" y1="45" x2="232" y2="45" stroke="var(--sage)" stroke-width="1.8" stroke-dasharray="3 3"></line>' +
+        '<rect x="232" y="26" width="76" height="38" rx="8" fill="var(--surface)" stroke="var(--sage)" stroke-width="1.5"></rect>' +
+        '<text x="270" y="49" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="var(--sage)" font-weight="600">SOP UI</text>' +
+        "</svg>"
+      );
+    }
+
+    if (p.id === "edureach-platform") {
+      return (
+        '<svg viewBox="0 0 320 90" aria-hidden="true">' +
+        '<rect x="14" y="26" width="80" height="38" rx="8" fill="var(--surface)" stroke="var(--sage)" stroke-width="1.5"></rect>' +
+        '<text x="54" y="49" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--sage)">Admissions</text>' +
+        '<path d="M94 45 L118 45" stroke="var(--sage)" stroke-width="1.8"></path>' +
+        '<rect x="118" y="20" width="84" height="50" rx="10" fill="var(--sage)"></rect>' +
+        '<text x="160" y="42" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#fff" font-weight="600">RAG AI</text>' +
+        '<text x="160" y="57" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#fff" opacity="0.9">GenAI + DB</text>' +
+        '<path d="M202 45 L226 45" stroke="var(--sage)" stroke-width="1.8"></path>' +
+        '<rect x="226" y="26" width="80" height="38" rx="8" fill="var(--surface)" stroke="var(--sage)" stroke-width="1.5"></rect>' +
+        '<text x="266" y="49" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--sage)">Vapi Call</text>' +
+        "</svg>"
+      );
+    }
+
+    if (p.id === "medicinal-plant-vit") {
+      var cells = "";
+      var opacities = [0.25, 0.55, 0.85, 0.4, 0.65, 0.95, 0.75, 0.35, 0.45, 0.8, 0.6, 0.3];
+      for (var i = 0; i < 12; i++) {
+        var col = i % 4;
+        var row = Math.floor(i / 4);
+        cells +=
+          '<rect x="' +
+          (28 + col * 24) +
+          '" y="' +
+          (12 + row * 22) +
+          '" width="20" height="18" rx="3" fill="var(--accent)" opacity="' +
+          opacities[i] +
+          '"></rect>';
+      }
+      return (
+        '<svg viewBox="0 0 320 90" aria-hidden="true">' +
+        cells +
+        '<path d="M134 45 L164 45" stroke="var(--accent)" stroke-width="1.8" stroke-dasharray="3 3"></path>' +
+        '<rect x="170" y="18" width="126" height="54" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.4"></rect>' +
+        '<text x="184" y="39" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="var(--accent)">ViT Top-3</text>' +
+        '<rect x="184" y="47" width="96" height="6" rx="3" fill="var(--accent)" opacity="0.85"></rect>' +
+        '<rect x="184" y="57" width="68" height="6" rx="3" fill="var(--accent)" opacity="0.45"></rect>' +
+        "</svg>"
+      );
+    }
+
+    if (p.id === "fertilizer-recommendation") {
+      return (
+        '<svg viewBox="0 0 320 90" aria-hidden="true">' +
+        '<rect class="vis-bar" x="34" y="14" width="42" height="58" rx="5" fill="var(--brass)"></rect>' +
+        '<text x="55" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="currentColor">DT 100%</text>' +
+        '<rect class="vis-bar" x="102" y="20" width="42" height="52" rx="5" fill="var(--brass)" opacity="0.82"></rect>' +
+        '<text x="123" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="currentColor">RF 95%</text>' +
+        '<rect class="vis-bar" x="170" y="26" width="42" height="46" rx="5" fill="var(--brass)" opacity="0.65"></rect>' +
+        '<text x="191" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="currentColor">LR 90%</text>' +
+        '<rect class="vis-bar" x="238" y="42" width="42" height="30" rx="5" fill="var(--border-strong)"></rect>' +
+        '<text x="259" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="currentColor">KNN 60%</text>' +
+        "</svg>"
+      );
+    }
+
+    if (p.id === "open-webui") {
+      return (
+        '<svg viewBox="0 0 320 90" aria-hidden="true">' +
+        '<rect x="28" y="12" width="264" height="66" rx="9" fill="var(--surface)" stroke="var(--sage)" stroke-width="1.4"></rect>' +
+        '<rect x="42" y="23" width="120" height="14" rx="7" fill="var(--sage-soft)"></rect>' +
+        '<rect x="130" y="44" width="146" height="22" rx="7" fill="var(--sage)"></rect>' +
+        '<text x="203" y="59" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#fff">Next.js 15 + Groq</text>' +
+        "</svg>"
+      );
+    }
+
+    if (p.id === "fraud-detection") {
+      return (
+        '<svg viewBox="0 0 320 90" aria-hidden="true">' +
+        '<polyline points="20,62 65,58 100,60 132,20 165,61 215,59 255,28 298,58" fill="none" stroke="var(--brass)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></polyline>' +
+        '<circle cx="132" cy="20" r="6" fill="var(--brass)"></circle>' +
+        '<circle cx="255" cy="28" r="5" fill="var(--brass)" opacity="0.75"></circle>' +
+        '<text x="144" y="24" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" fill="var(--brass)">Anomaly Flag</text>' +
+        "</svg>"
+      );
+    }
+
+    return (
+      '<svg viewBox="0 0 320 90" aria-hidden="true">' +
+      '<rect x="34" y="14" width="252" height="62" rx="8" fill="var(--surface)" stroke="var(--plum)" stroke-width="1.4"></rect>' +
+      '<circle cx="50" cy="27" r="3.5" fill="var(--plum)"></circle>' +
+      '<circle cx="62" cy="27" r="3.5" fill="var(--plum)" opacity="0.55"></circle>' +
+      '<circle cx="74" cy="27" r="3.5" fill="var(--plum)" opacity="0.3"></circle>' +
+      '<rect x="46" y="40" width="140" height="8" rx="4" fill="var(--plum)" opacity="0.75"></rect>' +
+      '<rect x="46" y="54" width="96" height="8" rx="4" fill="var(--plum)" opacity="0.35"></rect>' +
+      '<rect x="206" y="40" width="64" height="22" rx="5" fill="var(--plum-soft)"></rect>' +
+      "</svg>"
+    );
+  }
+
   /* ---------------- Projects ---------------- */
   function renderProjectFilters() {
     var wrap = document.getElementById("projectFilters");
@@ -158,7 +294,7 @@
     grid.innerHTML = list
       .map(function (p) {
         var tags = p.tech
-          .slice(0, 4)
+          .slice(0, 3)
           .map(function (t) {
             return "<span>" + escapeHtml(t) + "</span>";
           })
@@ -168,6 +304,10 @@
           '<article class="project-card" data-cat-tone="' +
           getCategoryTone(p.category) +
           '">' +
+          '<div class="project-visual">' +
+          renderProjectVisual(p) +
+          "</div>" +
+          '<div class="project-body">' +
           '<div class="project-top">' +
           '<span class="project-cat">' +
           escapeHtml(p.category) +
@@ -189,7 +329,7 @@
           '<div class="project-actions">' +
           '<button type="button" class="text-link" data-open="' +
           escapeHtml(p.id) +
-          '">Details &rarr;</button>' +
+          '">Inspect Details &rarr;</button>' +
           '<div class="project-links">' +
           (p.liveUrl
             ? '<a class="text-link" href="' +
@@ -199,6 +339,7 @@
           '<a class="text-link" href="' +
           escapeHtml(p.repoUrl) +
           '" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>' +
+          "</div>" +
           "</div>" +
           "</div>" +
           "</article>"
@@ -412,11 +553,11 @@
         "<h3>LinkedIn Licenses &amp; Certifications</h3>" +
         "<p>" +
         escapeHtml(CERTIFICATIONS.summary) +
-        " LinkedIn requires sign-in to view individual certificates automatically—open the live LinkedIn certifications page to inspect every credential.</p>" +
+        " LinkedIn requires sign-in to read individual entries automatically—view all verified credentials directly on LinkedIn.</p>" +
         "</div>" +
         '<a class="btn btn-primary" href="' +
         escapeHtml(CERTIFICATIONS.linkedinUrl) +
-        '" target="_blank" rel="noopener noreferrer">View on LinkedIn &nearr;</a>' +
+        '" target="_blank" rel="noopener noreferrer">Open LinkedIn Certifications &nearr;</a>' +
         "</div>";
       return;
     }
@@ -441,32 +582,271 @@
       "</div>";
   }
 
-  /* ---------------- Skills ---------------- */
+  /* ---------------- Skills Explorer (Interactive Donut + Spotlight) ---------------- */
+  function renderSkillsExplorer() {
+    var wrap = document.getElementById("skillsExplorer");
+    if (!wrap) return;
+
+    var totalSkills = SKILL_CATEGORIES.reduce(function (acc, g) {
+      return acc + g.skills.length;
+    }, 0);
+
+    var r = 74;
+    var circumference = 2 * Math.PI * r;
+    var offset = 0;
+
+    var slicesHtml = SKILL_CATEGORIES.map(function (g) {
+      var frac = g.skills.length / totalSkills;
+      var len = frac * circumference;
+      var gap = 4;
+      var dash = Math.max(4, len - gap);
+      var isActive = state.activeSkillDomain === g.id;
+      var opacity =
+        state.activeSkillDomain === "all" || isActive ? "1" : "0.35";
+      var html =
+        '<circle class="donut-slice' +
+        (isActive ? " active" : "") +
+        '" cx="98" cy="98" r="' +
+        r +
+        '" stroke="' +
+        (DOMAIN_COLORS[g.id] || "var(--accent)") +
+        '" stroke-dasharray="' +
+        dash.toFixed(2) +
+        " " +
+        circumference.toFixed(2) +
+        '" stroke-dashoffset="' +
+        (-offset).toFixed(2) +
+        '" opacity="' +
+        opacity +
+        '" data-domain-slice="' +
+        escapeHtml(g.id) +
+        '"></circle>';
+      offset += len;
+      return html;
+    }).join("");
+
+    var activeDomainObj = SKILL_CATEGORIES.find(function (g) {
+      return g.id === state.activeSkillDomain;
+    });
+    var centerNum = activeDomainObj ? activeDomainObj.skills.length : totalSkills;
+    var centerLbl = activeDomainObj ? activeDomainObj.name.split("&")[0].trim() : "Total Skills";
+
+    var legendHtml =
+      '<button type="button" class="legend-btn' +
+      (state.activeSkillDomain === "all" ? " active" : "") +
+      '" data-domain-slice="all">' +
+      '<span class="legend-dot" style="background:var(--ink)"></span>' +
+      "<span>All (" +
+      totalSkills +
+      ")</span></button>" +
+      SKILL_CATEGORIES.map(function (g) {
+        var active = state.activeSkillDomain === g.id;
+        return (
+          '<button type="button" class="legend-btn' +
+          (active ? " active" : "") +
+          '" data-domain-slice="' +
+          escapeHtml(g.id) +
+          '">' +
+          '<span class="legend-dot" style="background:' +
+          (DOMAIN_COLORS[g.id] || "var(--accent)") +
+          '"></span>' +
+          "<span>" +
+          escapeHtml(g.name.split(",")[0].split("&")[0].trim()) +
+          " (" +
+          g.skills.length +
+          ")</span></button>"
+        );
+      }).join("");
+
+    var spotlightHtml = "";
+    if (state.selectedSkill) {
+      var sk = state.selectedSkill;
+      var linksHtml =
+        sk.projects && sk.projects.length
+          ? sk.projects
+              .map(function (projName) {
+                return (
+                  '<button type="button" class="spotlight-proj-btn" data-jump-proj="' +
+                  escapeHtml(projName) +
+                  '">Open ' +
+                  escapeHtml(projName) +
+                  " &rarr;</button>"
+                );
+              })
+              .join("")
+          : '<a class="spotlight-proj-btn" href="' +
+            escapeHtml(PROFILE.leetcode) +
+            '" target="_blank" rel="noopener noreferrer">View LeetCode Profile &nearr;</a>';
+
+      spotlightHtml =
+        '<div>' +
+        '<span class="spotlight-kicker">' +
+        escapeHtml(sk.domain) +
+        "</span>" +
+        '<h3 class="spotlight-title">' +
+        escapeHtml(sk.name) +
+        "</h3>" +
+        '<p class="spotlight-desc">' +
+        (sk.projects && sk.projects.length
+          ? "Applied directly in " +
+            sk.projects.length +
+            " shipped " +
+            (sk.projects.length === 1 ? "project" : "projects") +
+            ". Select any link below to inspect the work."
+          : "Practiced through algorithmic problem solving and coding challenges on LeetCode.") +
+        "</p>" +
+        "</div>" +
+        '<div class="spotlight-links">' +
+        linksHtml +
+        "</div>";
+    } else {
+      spotlightHtml =
+        '<div>' +
+        '<span class="spotlight-kicker">Interactive Skill Inspector</span>' +
+        '<h3 class="spotlight-title">' +
+        (activeDomainObj ? escapeHtml(activeDomainObj.name) : "4 Core Engineering Pillars") +
+        "</h3>" +
+        '<p class="spotlight-desc">' +
+        (activeDomainObj
+          ? escapeHtml(activeDomainObj.summary) + " Click any technology pill below to see matching projects."
+          : "Click a slice on the chart to focus on a domain, or select any skill pill below to trace where it was applied across your repositories and Edutrack internship.") +
+        "</p>" +
+        "</div>" +
+        '<div class="spotlight-links">' +
+        '<button type="button" class="spotlight-proj-btn" data-go="projects">Explore 10 Projects &rarr;</button>' +
+        '<button type="button" class="spotlight-proj-btn" data-go="experience">Edutrack Internship &rarr;</button>' +
+        "</div>";
+    }
+
+    wrap.innerHTML =
+      '<div class="skills-chart-card">' +
+      '<div class="donut-wrap">' +
+      '<svg class="donut-svg" viewBox="0 0 196 196">' +
+      slicesHtml +
+      "</svg>" +
+      '<div class="donut-center">' +
+      '<div class="donut-num">' +
+      centerNum +
+      "</div>" +
+      '<div class="donut-label">' +
+      escapeHtml(centerLbl) +
+      "</div>" +
+      "</div>" +
+      "</div>" +
+      '<div class="donut-legend">' +
+      legendHtml +
+      "</div>" +
+      "</div>" +
+      '<div class="skills-spotlight-card">' +
+      spotlightHtml +
+      "</div>";
+
+    wrap.querySelectorAll("[data-domain-slice]").forEach(function (el) {
+      el.addEventListener("click", function () {
+        var id = el.getAttribute("data-domain-slice");
+        state.activeSkillDomain =
+          state.activeSkillDomain === id && id !== "all" ? "all" : id;
+        state.selectedSkill = null;
+        renderSkillsExplorer();
+        renderSkills();
+      });
+    });
+
+    wrap.querySelectorAll("[data-jump-proj]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var targetName = btn.getAttribute("data-jump-proj");
+        if (targetName === "Edutrack") {
+          setView("experience", true);
+          return;
+        }
+        var found = PROJECTS.find(function (p) {
+          return p.title.toLowerCase() === targetName.toLowerCase();
+        });
+        if (found) {
+          setView("projects", true);
+          openProjectModal(found.id);
+        }
+      });
+    });
+  }
+
   function renderSkills() {
     var grid = document.getElementById("skillsGrid");
     if (!grid) return;
 
-    grid.innerHTML = SKILL_CATEGORIES.map(function (group) {
-      var pills = group.skills
-        .map(function (sk) {
-          return '<span class="skill-pill">' + escapeHtml(sk.name) + "</span>";
-        })
-        .join("");
+    var groups =
+      state.activeSkillDomain === "all"
+        ? SKILL_CATEGORIES
+        : SKILL_CATEGORIES.filter(function (g) {
+            return g.id === state.activeSkillDomain;
+          });
 
-      return (
-        '<article class="skill-card">' +
-        "<h3>" +
-        escapeHtml(group.name) +
-        "</h3>" +
-        "<p>" +
-        escapeHtml(group.summary) +
-        "</p>" +
-        '<div class="skill-pills">' +
-        pills +
-        "</div>" +
-        "</article>"
-      );
-    }).join("");
+    grid.innerHTML = groups
+      .map(function (group) {
+        var color = DOMAIN_COLORS[group.id] || "var(--accent)";
+        var pills = group.skills
+          .map(function (sk) {
+            var selected =
+              state.selectedSkill && state.selectedSkill.name === sk.name;
+            return (
+              '<button type="button" class="skill-pill' +
+              (selected ? " selected" : "") +
+              '" data-skill-name="' +
+              escapeHtml(sk.name) +
+              '" data-skill-domain="' +
+              escapeHtml(group.name) +
+              '">' +
+              escapeHtml(sk.name) +
+              "</button>"
+            );
+          })
+          .join("");
+
+        return (
+          '<article class="skill-card' +
+          (state.activeSkillDomain === group.id ? " active-domain" : "") +
+          '" style="border-top-color:' +
+          color +
+          '">' +
+          '<div class="skill-card-head">' +
+          "<h3>" +
+          escapeHtml(group.name) +
+          "</h3>" +
+          '<span class="skill-count">' +
+          group.skills.length +
+          " skills</span>" +
+          "</div>" +
+          "<p>" +
+          escapeHtml(group.summary) +
+          "</p>" +
+          '<div class="skill-pills">' +
+          pills +
+          "</div>" +
+          "</article>"
+        );
+      })
+      .join("");
+
+    grid.querySelectorAll("[data-skill-name]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var name = btn.getAttribute("data-skill-name");
+        var domain = btn.getAttribute("data-skill-domain");
+        var foundSkill = null;
+        SKILL_CATEGORIES.forEach(function (g) {
+          g.skills.forEach(function (s) {
+            if (s.name === name) foundSkill = s;
+          });
+        });
+        if (!foundSkill) return;
+        state.selectedSkill = {
+          name: foundSkill.name,
+          domain: domain,
+          projects: foundSkill.projects,
+        };
+        renderSkillsExplorer();
+        renderSkills();
+      });
+    });
   }
 
   /* ---------------- Utilities ---------------- */
@@ -530,6 +910,7 @@
   renderProjects();
   renderExperience();
   renderCertifications();
+  renderSkillsExplorer();
   renderSkills();
   initUtilities();
   initViewRouting();
